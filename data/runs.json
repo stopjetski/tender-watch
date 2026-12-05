@@ -712,5 +712,47 @@
    }
   },
   "alarms": []
+ },
+ {
+  "date": "2026-12-05",
+  "started_at": "2026-12-05T03:15:20Z",
+  "sources": {
+   "worldbank": {
+    "enabled": true,
+    "seen": 749,
+    "new": 126,
+    "updated": 4,
+    "closed": 47,
+    "parse_errors": 0,
+    "fatal": null,
+    "blocked": false,
+    "requests": 3,
+    "completeness": {
+     "notices": 749,
+     "fields": {
+      "title": 100,
+      "description": 99,
+      "country_code": 100,
+      "country_name": 100,
+      "sector": 80,
+      "project_name": 100,
+      "project_id": 100,
+      "borrower_or_implementing_agency": 99,
+      "language": 100,
+      "published_date": 100,
+      "deadline": 27,
+      "source_url": 100,
+      "document_urls": 0
+     },
+     "deadline_where_expected": 100,
+     "deadline_expected_on": 200,
+     "multinational": 109
+    }
+   },
+   "afdb": {
+    "enabled": false
+   }
+  },
+  "alarms": []
  }
 ]
