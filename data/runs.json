@@ -1570,5 +1570,34 @@
   "alarms": [
    "worldbank: returned 0 notices"
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "started_at": "2026-12-26T01:57:24Z",
+  "sources": {
+   "worldbank": {
+    "enabled": true,
+    "seen": 0,
+    "new": 0,
+    "updated": 0,
+    "closed": 6,
+    "parse_errors": 0,
+    "fatal": null,
+    "blocked": false,
+    "requests": 2,
+    "completeness": {
+     "notices": 0,
+     "fields": {},
+     "deadline_where_expected": null,
+     "multinational": 0
+    }
+   },
+   "afdb": {
+    "enabled": false
+   }
+  },
+  "alarms": [
+   "worldbank: returned 0 notices"
+  ]
  }
 ]
